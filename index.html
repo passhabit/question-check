@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; connect-src 'none'; form-action 'none'">
+<title>Question Check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Question Check</h1>
+  <p class="lead">Paste a multiple-choice test. See where it gives its own answers away.</p>
+  <label for="text" class="note">One question, then its choices. Put a * in front of the right one.</label>
+  <textarea id="text" spellcheck="false" placeholder="1. What is the capital of Oregon?&#10;A) Portland&#10;*B) Salem&#10;C) Eugene&#10;D) Bend"></textarea>
+  <p><button id="go" type="button">Check My Questions</button></p>
+  <section id="out" aria-live="polite"></section>
+  <p class="note">Your questions stay in this browser tab. Nothing is sent or saved.</p>
+  <p class="note">Made by <a href="https://passhabit.com/" target="_blank" rel="noopener">Pass Habit</a>, practice for licensing exams.</p>
+</main>
+<script src="questioncheck.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
